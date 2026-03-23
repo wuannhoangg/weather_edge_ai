@@ -1,0 +1,24 @@
+# config.yaml
+data:
+  filepath: "data/weatherHistory.csv"
+  filetestpath: "data/Test.csv"
+  target_col: "Precip Type"
+  datetime_col: "Formatted Date"
+  feature_cols: 
+    - "Temperature (C)"
+    - "Humidity"
+    - "Wind Speed (km/h)"
+    - "Visibility (km)"
+    - "Pressure (millibars)"
+  train_split_ratio: 0.8
+
+windowing:
+  window_size: 24
+  
+model:
+  algorithm: "RandomForest"
+  hyperparameters:
+    n_estimators: 100
+    max_depth: 6
+    random_state: 42
+    n_jobs: -1
